@@ -1,0 +1,4 @@
+Título: Comandos básicos
+ls – lista os ficheiros da pasta
+cd – muda de pasta
+pwd – mostra a pasta atual
