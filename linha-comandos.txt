@@ -1,4 +1,4 @@
 Comandos básicos de terminal
 ls - lista os ficheiros da pasta atual
-cd - muda de pasta
+cd - muda para outra pasta
 pwd - mostra o caminho da pasta atual
