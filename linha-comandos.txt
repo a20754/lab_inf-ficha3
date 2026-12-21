@@ -1,4 +1,4 @@
-Título: Comandos básicos
-ls – lista os ficheiros da pasta
-cd – muda de pasta
-pwd – mostra a pasta atual
+Comandos básicos de terminal
+ls - lista os ficheiros da pasta atual
+cd - muda de pasta
+pwd - mostra o caminho da pasta atual
