@@ -1,4 +1,4 @@
-Guia de comandos – Lab_Inf LESI
+Título B (main)
 
 Elementos do grupo:
 - Carlos Emanuel Fernandes Silva
